@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Georgie Kelsey | Exploring Community, Faith, and What It Means to Truly Belong</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'masthead': ['Playfair Display', 'serif'],
+                        'literary': ['Source Serif Pro', 'serif'],
+                        'display': ['Libre Baskerville', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'literary': {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                            950: '#0a0a0a',
+                        },
+                        'ink': {
+                            50: '#fafafa',
+                            100: '#f4f4f5',
+                            200: '#e4e4e7',
+                            300: '#d4d4d8',
+                            400: '#a1a1aa',
+                            500: '#71717a',
+                            600: '#52525b',
+                            700: '#3f3f46',
+                            800: '#27272a',
+                            900: '#18181b',
+                            950: '#09090b',
+                        },
+                        'paper': {
+                            50: '#fefefe',
+                            100: '#fdfdfd',
+                            200: '#fafafa',
+                            300: '#f7f7f7',
+                            400: '#f1f1f1',
+                            500: '#e8e8e8',
+                            600: '#d1d1d1',
+                            700: '#b4b4b4',
+                            800: '#8a8a8a',
+                            900: '#6a6a6a',
+                        }
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    maxWidth: {
+                        'prose': '65ch',
+                        'literary': '45rem',
+                        'content': '80rem',
+                    },
+                    lineHeight: {
+                        'literary': '1.6',
+                        'loose': '1.7',
+                    },
+                    animation: {
+                        'slide-up': 'slideUp 0.6s cubic-bezier(0.4, 0, 0.2, 1)',
+                        'slide-right': 'slideRight 0.8s cubic-bezier(0.4, 0, 0.2, 1)',
+                        'fade-in': 'fadeIn 0.8s ease-out',
+                        'slide-in-left': 'slideInLeft 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+                        'scale-in': 'scaleIn 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(60px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes slideRight {
+            from { opacity: 0; transform: translateX(-60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-100px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* Strong Paris Review Typography */
+        .masthead-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: 0.05em;
+            color: #0a0a0a;
+            text-transform: uppercase;
+        }
+        
+        .literary-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: #171717;
+        }
+        
+        .literary-subtitle {
+            font-family: 'Source Serif Pro', serif;
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            font-weight: 400;
+            line-height: 1.4;
+            font-style: italic;
+            color: #525252;
+        }
+        
+        .literary-heading {
+            font-family: 'Libre Baskerville', serif;
+            font-size: clamp(1.375rem, 2.5vw, 2rem);
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.005em;
+            color: #171717;
+        }
+        
+        .literary-body {
+            font-family: 'Source Serif Pro', serif;
+            font-size: 1.0625rem;
+            line-height: 1.6;
+            font-weight: 400;
+            color: #27272a;
+        }
+        
+        .literary-large {
+            font-family: 'Source Serif Pro', serif;
+            font-size: 1.1875rem;
+            line-height: 1.55;
+            font-weight: 400;
+            color: #18181b;
+        }
+        
+        .literary-small {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8125rem;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            color: #52525b;
+        }
+        
+        .literary-caps {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.6875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-weight: 600;
+            color: #71717a;
+        }
+        
+        .nav-menu {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #404040;
+        }
+        
+        .drop-cap::first-letter {
+            font-family: 'Playfair Display', serif;
+            float: left;
+            font-size: 3.5rem;
+            line-height: 1;
+            padding-right: 0.08em;
+            margin-top: 0.05em;
+            font-weight: 700;
+            color: #171717;
+        }
+        
+        .interactive-card {
+            background: #fefefe;
+            border: 1px solid #e5e5e5;
+            padding: 1.5rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .interactive-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0,0,0,0.02), transparent);
+            transition: left 0.6s ease;
+        }
+        
+        .interactive-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            border-color: #d4d4d4;
+        }
+        
+        .interactive-card:hover::before {
+            left: 100%;
+        }
+        
+        .literary-button {
+            background: #171717;
+            color: #fafafa;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .literary-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            transition: left 0.4s ease;
+        }
+        
+        .literary-button:hover {
+            background: #262626;
+            transform: translateY(-1px);
+        }
+        
+        .literary-button:hover::before {
+            left: 100%;
+        }
+        
+        .sliding-nav {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.95);
+            border-bottom: 1px solid rgba(229, 229, 229, 0.8);
+            transition: all 0.25s ease;
+        }
+        
+        .nav-item {
+            position: relative;
+            transition: all 0.25s ease;
+            padding: 0.5rem 0;
+        }
+        
+        .nav-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: #171717;
+            transition: all 0.25s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-item:hover::after {
+            width: 100%;
+        }
+        
+        .dynamic-grid {
+            display: grid;
+            grid-template-columns: 1fr 1px 1fr;
+            gap: 3rem;
+            align-items: start;
+            position: relative;
+        }
+        
+        .animated-divider {
+            width: 1px;
+            height: 100%;
+            background: #e5e5e5;
+            min-height: 16rem;
+            position: relative;
+        }
+        
+        .literary-quote {
+            font-family: 'Source Serif Pro', serif;
+            font-size: clamp(1.125rem, 2.5vw, 1.375rem);
+            line-height: 1.45;
+            font-style: italic;
+            border-left: 2px solid #d4d4d4;
+            padding-left: 1.5rem;
+            margin: 2rem 0;
+            color: #27272a;
+            transition: all 0.3s ease;
+        }
+        
+        .literary-quote:hover {
+            transform: translateX(8px);
+            border-left-color: #a3a3a3;
+        }
+        
+        .scroll-trigger {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        .scroll-trigger.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .literary-link {
+            color: #171717;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+        
+        .literary-link:hover {
+            border-bottom-color: #a3a3a3;
+        }
+        
+        .literary-ornament {
+            color: #a3a3a3;
+            font-family: 'Source Serif Pro', serif;
+            font-size: 1.25rem;
+        }
+        
+        .literary-rule {
+            width: 100%;
+            height: 1px;
+            background: #e5e5e5;
+            margin: 2.5rem 0;
+        }
+        
+        /* Featured Content Sidebar Style */
+        .featured-sidebar {
+            background: #171717;
+            color: #fafafa;
+            padding: 2rem;
+        }
+        
+        .featured-item {
+            border-bottom: 1px solid #404040;
+            padding: 1.5rem 0;
+        }
+        
+        .featured-item:last-child {
+            border-bottom: none;
+        }
+        
+        .featured-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-style: italic;
+            color: #a3a3a3;
+            margin-bottom: 0.5rem;
+        }
+        
+        .featured-title {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 1.125rem;
+            font-weight: 400;
+            line-height: 1.3;
+            margin-bottom: 0.5rem;
+        }
+        
+        .featured-author {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8125rem;
+            color: #d4d4d4;
+        }
+        
+        @media (max-width: 768px) {
+            .dynamic-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .animated-divider {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-paper-50 text-ink-900">
+    
+    <!-- Paris Review Style Masthead & Navigation -->
+    <header class="bg-white border-b-2 border-literary-900">
+        <div class="max-w-content mx-auto px-6 lg:px-8">
+            <!-- Top Bar -->
+            <div class="flex items-center justify-between py-4 border-b border-literary-200">
+                <div class="flex items-center space-x-6 text-sm">
+                    <span class="literary-small">EVENTS</span>
+                    <span class="literary-small">NEWSLETTER</span>
+                    <span class="literary-small">CONTACT</span>
+                </div>
+                <div class="flex items-center space-x-6 text-sm">
+                    <a href="#" class="literary-small hover:text-ink-900">SUBSCRIBE</a>
+                </div>
+            </div>
+            
+            <!-- Main Header -->
+            <div class="py-6">
+                <div class="flex items-center justify-between">
+                    <div class="animate-slide-right">
+                        <h1 class="masthead-title">GEORGIE KELSEY</h1>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Main Navigation -->
+            <nav class="py-4">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-8">
+                        <a href="/writing" class="nav-menu nav-item hover:text-ink-900">WRITING</a>
+                        <a href="/about" class="nav-menu nav-item hover:text-ink-900">ABOUT</a>
+                        <a href="/training" class="nav-menu nav-item hover:text-ink-900">TRAINING</a>
+                        <a href="/press" class="nav-menu nav-item hover:text-ink-900">PRESS</a>
+                        <a href="/newsletter" class="nav-menu nav-item hover:text-ink-900">NEWSLETTER</a>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="literary-button">SUBSCRIBE</button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section - Strong Typography -->
+    <section class="py-16">
+        <div class="max-w-content mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <!-- Main Content -->
+                <div class="lg:col-span-2">
+                    <div class="scroll-trigger">
+                        <div class="literary-caps mb-6">
+                            Writer · Community Builder · Co-founder, FOUNT Church NYC
+                        </div>
+                        <h2 class="literary-title mb-8">
+                            Exploring community, faith, and what it means to truly belong
+                        </h2>
+                        
+                        <div class="literary-rule"></div>
+                        
+                        <div class="space-y-6 mt-8">
+                            <p class="literary-large">
+                                I write about the intersection of faith and culture, the art of building community in challenging places, 
+                                and what it means to create something that endures.
+                            </p>
+                            <p class="literary-body">
+                                My work explores motherhood in the city, the sacred in ordinary moments, and the slow work of healing 
+                                that happens around dinner tables. I am interested in the spaces where people come alive, the 
+                                conversations that matter, and the stories that connect us across difference.
+                            </p>
+                            <p class="literary-body">
+                                For over a decade, I have been part of building <a href="https://fount.nyc" class="literary-link font-semibold">FOUNT Church NYC</a> 
+                                with my husband <a href="https://joshkelsey.org" class="literary-link font-semibold">Josh Kelsey</a>, learning what it means to 
+                                create authentic connection in one of the world's most challenging cities.
+                            </p>
+                            <p class="literary-body">
+                                Her work with Josh Kelsey building FOUNT Church and developing community leaders has been featured in 
+                                <a href="#" class="literary-link">RELEVANT Magazine</a> (alongside Tim Keller), 
+                                <a href="#" class="literary-link">Yahoo Finance</a>, 
+                                <a href="#" class="literary-link">Business Matters</a>, and 
+                                <a href="#" class="literary-link">CEOWorld Magazine</a>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Featured Content Sidebar -->
+                <div class="lg:col-span-1">
+                    <div class="featured-sidebar scroll-trigger">
+                        <h3 class="featured-label">Recent Work</h3>
+                        
+                        <article class="featured-item">
+                            <div class="featured-label">Featured Essay</div>
+                            <h4 class="featured-title">
+                                <a href="#" class="text-white hover:text-gray-200">Why Dinner Tables Still Matter in a Screen-First World</a>
+                            </h4>
+                            <div class="featured-author">By Georgie Kelsey</div>
+                        </article>
+                        
+                        <article class="featured-item">
+                            <div class="featured-label">On Community</div>
+                            <h4 class="featured-title">
+                                <a href="#" class="text-white hover:text-gray-200">Building Community in the World's Hardest Cities</a>
+                            </h4>
+                            <div class="featured-author">By Georgie Kelsey</div>
+                        </article>
+                        
+                        <article class="featured-item">
+                            <div class="featured-label">On Faith</div>
+                            <h4 class="featured-title">
+                                <a href="#" class="text-white hover:text-gray-200">The Art of Lingering</a>
+                            </h4>
+                            <div class="featured-author">By Georgie Kelsey</div>
+                        </article>
+                        
+                        <article class="featured-item">
+                            <div class="featured-label">On Connection</div>
+                            <h4 class="featured-title">
+                                <a href="#" class="text-white hover:text-gray-200">Letters from the Table</a>
+                            </h4>
+                            <div class="featured-author">By Georgie Kelsey</div>
+                        </article>
+                        
+                        <div class="pt-4 mt-6 border-t border-literary-600">
+                            <a href="/writing" class="literary-small text-gray-300 hover:text-white">
+                                SEE MORE STORIES →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Essay Excerpt -->
+    <section class="py-16 bg-paper-100">
+        <div class="max-w-content mx-auto px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="scroll-trigger">
+                    <div class="literary-caps mb-4">Featured Essay · April 2026</div>
+                    <h3 class="literary-title mb-8">Why Dinner Tables Still Matter in a Screen-First World</h3>
+                    
+                    <div class="literary-rule"></div>
+                    
+                    <div class="space-y-6 mt-8">
+                        <p class="drop-cap literary-body">
+                            In a culture that values efficiency over depth, speed over presence, the dinner table has become 
+                            a form of resistance. We've gained access to the whole world but lost the art of being present 
+                            with our actual neighbors.
+                        </p>
+                        <p class="literary-body">
+                            This isn't just about church or faith communities. It's about the fundamental way human beings 
+                            are wired. We're embodied creatures. We need eye contact, physical presence, shared experience 
+                            in real time and space.
+                        </p>
+                        <p class="literary-body">
+                            Every Wednesday night for ten years, our living room in Brooklyn has been filled with the same 
+                            ritual: eight chairs around a table that's too small, conversations that run too late, and the 
+                            slow work of becoming known. It's nothing revolutionary—just people showing up, again and again, 
+                            to the simple act of eating together.
+                        </p>
+                        
+                        <div class="flex items-center justify-between pt-6">
+                            <button class="literary-button">Continue Reading</button>
+                            <span class="literary-small">8 minute read</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pull Quote -->
+    <section class="py-16">
+        <div class="max-w-content mx-auto px-6 lg:px-8">
+            <div class="max-w-prose mx-auto text-center scroll-trigger">
+                <div class="literary-ornament mb-8">❦</div>
+                <blockquote class="literary-quote text-center border-none pl-0 pr-0">
+                    "We're raising a generation that knows how to connect online but struggles with face-to-face conversation. 
+                    The dinner table won't solve all of these problems. But it's a place to start."
+                </blockquote>
+                <cite class="literary-small block mt-6">
+                    — From "Why Dinner Tables Still Matter in a Screen-First World"
+                </cite>
+                <div class="literary-ornament mt-8">❦</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-paper-100">
+        <div class="max-w-content mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div class="lg:col-span-2 scroll-trigger">
+                    <div class="literary-caps mb-4">About</div>
+                    <h3 class="literary-title mb-8">Georgie Kelsey</h3>
+                    
+                    <div class="literary-rule"></div>
+                    
+                    <div class="literary-body space-y-6 mt-8">
+                        <p class="drop-cap">
+                            Georgie Kelsey is a writer and community builder based between New York City and Sydney. 
+                            She co-founded <a href="https://fount.nyc" class="literary-link font-semibold">FOUNT Church NYC</a> with 
+                            <a href="https://joshkelsey.org" class="literary-link font-semibold">Josh Kelsey</a> in 2013, 
+                            building a community that spans New York's five boroughs with church plants in Paris and Berlin.
+                        </p>
+                        <p>
+                            She writes weekly about community, cities, motherhood, and what it means to build something 
+                            that lasts in a fast-moving world. Her work has appeared in various publications and explores 
+                            the intersection of faith and culture, the challenges of urban living, and the art of 
+                            creating spaces where people can truly be known.
+                        </p>
+                        <p>
+                            When not writing, she can usually be found around a dinner table somewhere, asking 
+                            questions and staying too late for the conversation.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-1 scroll-trigger space-y-8">
+                    <!-- Photo Placeholder -->
+                    <div class="interactive-card aspect-[3/4] flex items-center justify-center text-ink-400 bg-paper-50">
+                        <span class="literary-small">Photograph</span>
+                    </div>
+                    
+                    <!-- Details -->
+                    <div class="interactive-card">
+                        <h5 class="literary-caps mb-4">Details</h5>
+                        <dl class="space-y-3 literary-small">
+                            <div class="flex justify-between items-center py-2 border-b border-paper-200">
+                                <dt class="text-ink-700">Location</dt>
+                                <dd class="text-right text-ink-900 font-medium">New York & Sydney</dd>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-paper-200">
+                                <dt class="text-ink-700">Co-founded</dt>
+                                <dd class="text-right text-ink-900 font-medium">FOUNT Church NYC (2013)</dd>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-paper-200">
+                                <dt class="text-ink-700">Focus</dt>
+                                <dd class="text-right text-ink-900 font-medium">Community, Faith, Writing</dd>
+                            </div>
+                            <div class="flex justify-between items-center py-2">
+                                <dt class="text-ink-700">Collaborator</dt>
+                                <dd class="text-right">
+                                    <a href="https://joshkelsey.org" class="literary-link font-medium">Josh Kelsey</a>
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16">
+        <div class="max-w-content mx-auto px-6 lg:px-8">
+            <div class="max-w-prose mx-auto text-center scroll-trigger">
+                <div class="literary-caps mb-4">Newsletter</div>
+                <h3 class="literary-heading mb-8">Weekly Notes on Community & Faith</h3>
+                <div class="literary-rule w-16 mx-auto"></div>
+                <p class="literary-body mb-10 mt-8">
+                    Subscribe for weekly writing on community, faith, and what it means to truly belong. 
+                    Essays delivered to your inbox every Sunday morning.
+                </p>
+                <button class="literary-button">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t-2 border-literary-900 bg-paper-100 py-12">
+        <div class="max-w-content mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-4 gap-8">
+                <div class="lg:col-span-2 scroll-trigger">
+                    <h4 class="masthead-title text-2xl mb-6">GEORGIE KELSEY</h4>
+                    <p class="literary-body mb-6 max-w-md">
+                        Writer and community builder, co-founder of 
+                        <a href="https://fount.nyc" class="literary-link font-semibold">FOUNT Church NYC</a> 
+                        with <a href="https://joshkelsey.org" class="literary-link font-semibold">Josh Kelsey</a>. 
+                        Exploring community, faith, and what it means to truly belong.
+                    </p>
+                </div>
+                
+                <div class="scroll-trigger">
+                    <h5 class="literary-caps mb-4">Navigate</h5>
+                    <ul class="space-y-2 literary-small">
+                        <li><a href="/about" class="literary-link">About</a></li>
+                        <li><a href="/writing" class="literary-link">Writing</a></li>
+                        <li><a href="/training" class="literary-link">Training</a></li>
+                        <li><a href="/press" class="literary-link">Press</a></li>
+                        <li><a href="/newsletter" class="literary-link">Newsletter</a></li>
+                        <li><a href="/contact" class="literary-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="scroll-trigger">
+                    <h5 class="literary-caps mb-4">Connect</h5>
+                    <ul class="space-y-2 literary-small">
+                        <li><a href="https://georgiekelsey.substack.com" class="literary-link">Substack</a></li>
+                        <li><a href="https://medium.com/@georgiekelsey" class="literary-link">Medium</a></li>
+                        <li><a href="https://twitter.com/georgiekelsey" class="literary-link">Twitter</a></li>
+                        <li><a href="https://www.instagram.com/georgieclaire" class="literary-link">Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/in/georgie-kelsey" class="literary-link">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="literary-rule mt-8 mb-6"></div>
+            <div class="flex justify-between items-center literary-small text-ink-600">
+                <p>© 2026 Georgie Kelsey</p>
+                <p class="literary-subtitle">
+                    "Stories from the intersection of faith and life"
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll trigger animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.scroll-trigger').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+</html>
